@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>放学以后</title><description>做游戏，画特效，记录一点日常。</description><link>https://wuchangww.github.io/</link><templateTheme>Aemeath</templateTheme><templateThemeVersion>4.17.3</templateThemeVersion><templateThemeUrl>https://github.com/Jarvis0227/Aemeath</templateThemeUrl><lastBuildDate>Wed, 30 Dec 2026 09:27:52 GMT</lastBuildDate><item><title>看见麦田以后，再拐一个弯</title><link>https://wuchangww.github.io/posts/first-move/</link><guid isPermaLink="true">https://wuchangww.github.io/posts/first-move/</guid><description>一张首屏截图能证明画面出现了。要验证游戏真的能玩，我还想看到麦茬跟着手指转弯。</description><pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;灰屏的问题修过一次，资源地址也已经对上了，换到受限的宿主里却还能卡住。那次做《无边麦田》，我给启动测试加了一个很小的动作。&lt;/p&gt;
+&lt;h2&gt;从画布到麦田&lt;/h2&gt;
+&lt;p&gt;游戏先要读到脚本和配置。临时地址在普通浏览器里能打开，到了广告宿主却可能被拦下来。后来保留原来的游戏数据，把启动时要用的内容从包内直接交给引擎。&lt;/p&gt;
+&lt;p&gt;还有一个容易错过的时机。收到可见通知的时候，画布未必已经有了宽高。要等这两个条件都满足，再让游戏启动一次。把通知重复发一遍，也不该多出第二个场景。&lt;/p&gt;
+&lt;h2&gt;让路线留下痕迹&lt;/h2&gt;
+&lt;p&gt;我会先按住画面往右上拖一段，再换个方向。看角色有没有跟上，看身后割开的麦茬有没有拐弯，最后看收下来的麦子有没有出现在角色身上。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/works/W07-3.webp&quot; alt=&quot;转弯后留在麦田里的收割轨迹&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;这个弯很有用。角色自己往前跑，也能留下一条直线。临时改变方向以后，轨迹还跟得上，才更有把握说这次输入确实生效了。&lt;/p&gt;</content:encoded></item><item><title>手指挡住数字，还能看懂升级吗？</title><link>https://wuchangww.github.io/posts/blade-count/</link><guid isPermaLink="true">https://wuchangww.github.io/posts/blade-count/</guid><description>《美食大乱斗》里，从三把刀到八把刀，最直观的变化在角色周围。</description><pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;捡起道具的一瞬间，玩家的手指很可能还停在屏幕上。如果恰好挡住那行数字，他怎么知道刚才自己拿到了什么？&lt;/p&gt;
+&lt;h2&gt;先看三把刀&lt;/h2&gt;
+&lt;p&gt;开局只有三把刀，刀与刀之间留了很大的空隙。画面里还有一个发光的「+5」，要拿到它，角色得先从旁边的食物之间穿过去。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/works/W06-2.webp&quot; alt=&quot;拾取前的刀圈&quot; /&gt;&lt;/p&gt;
+&lt;h2&gt;再看八把刀&lt;/h2&gt;
+&lt;p&gt;吃掉道具以后，地上的提示消失，身边的刀圈明显变密。哪怕不去数，也能看出来刚刚发生了一次强化。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/works/W06-1.webp&quot; alt=&quot;拾取以后角色周围的刀圈&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;我喜欢把这两张图放在一起，然后单独试一次转向。刀变多以后，还得跟着角色移动，下一次接触敌人时也得正常攻击。至于玩家会不会因为这次反馈多玩一会儿，单靠截图还没法回答。&lt;/p&gt;</content:encoded></item><item><title>首领出场时，谁的时间该停？</title><link>https://wuchangww.github.io/posts/boss-clock/</link><guid isPermaLink="true">https://wuchangww.github.io/posts/boss-clock/</guid><description>镜头被第二个首领占住的几秒钟，跑道上的队伍怎么办？</description><pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;《地铁数字门》有一段首领出场演出。我试过让演出和战斗同时进行。画面一直在动，可镜头把注意力带走以后，玩家很难继续照看原来的队伍。&lt;/p&gt;
+&lt;h2&gt;把两只钟分开&lt;/h2&gt;
+&lt;p&gt;一只钟负责镜头和首领登场，另一只钟负责战斗倒计时和伤害。如果一起停，首领也出不来。如果都不停，等镜头回来时，战况可能已经变了。&lt;/p&gt;
+&lt;p&gt;最后留给第二个首领的版本是让演出继续，战斗暂停。&lt;/p&gt;
+&lt;h2&gt;三个时间点&lt;/h2&gt;
+&lt;p&gt;我会在预警出现时记下倒计时和血量，等演出走到中间再看一次。两样数值都应该停在原处，镜头却要继续向前。切回跑道以后，数值才重新变化。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/works/W08-3.webp&quot; alt=&quot;战斗恢复后的跑道&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;最后还有一项容易遗漏的检查。再玩一轮，看看第一个首领。它原本没有这段暂停，不能因为改了共用的计时逻辑，跟着一起停下来。&lt;/p&gt;</content:encoded></item><item><title>最后一枪，为什么还剩一个 1？</title><link>https://wuchangww.github.io/posts/one-left/</link><guid isPermaLink="true">https://wuchangww.github.io/posts/one-left/</guid><description>同一条巴黎跑道，两种伤害规则，把目标打到最后才最容易看出区别。</description><pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;两版《巴黎数字门》的开场几乎一样。都从 1000 开始，命中后目标上的数字都会变小。只试玩开场，很容易以为两版的差别只是打得快慢不同。&lt;/p&gt;
+&lt;h2&gt;把目标打到边界&lt;/h2&gt;
+&lt;p&gt;我把这个问题拆成两次观察。先在中段连续打几枪，逐次看数值下降了多少。然后把目标打到 1，再补上一枪。&lt;/p&gt;
+&lt;p&gt;线性试版能把最后一个 1 打掉，目标也会淡出。换回平方递减的版本，数字最低留在 1。&lt;/p&gt;
+&lt;h2&gt;命中和消失分别看&lt;/h2&gt;
+&lt;p&gt;验收时我会把数字、命中反馈和目标是否可见分开记。一枪有特效，并不能说明数字一定减了。数字到了 0，也还要看目标有没有退出画面。&lt;/p&gt;
+&lt;p&gt;作品页里的两组截图记录了开场和命中的变化。最后一枪的区别，来自当时保留的两套规则。&lt;/p&gt;</content:encoded></item></channel></rss>
